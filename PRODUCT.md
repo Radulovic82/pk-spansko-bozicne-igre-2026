@@ -32,7 +32,7 @@ The link is shared in the group chat. It's read on phones right after training a
 - Static and read-only. No backend.
 - Must be fully responsive: works perfectly on mobile and desktop.
 - Scoring: in every game, points are 1 for the worst result up to N for the best (N = number of swimmers in the group); the overall result is the sum of points across that group's three games. Ties share a place.
-- B group games: 3×50 crawl "kiselih" (average of 3×50 crawl with 20 s rest ÷ 50 m crawl PR; the lowest percentage wins), streamline elimination on breaststroke, and 25 backstroke with a cup on the head (time + 5 s per cup drop; the fastest wins).
+- B group games: 3×50 crawl "kiselih" (average of 3×50 crawl with 15 s rest ÷ 50 m crawl PR; the lowest percentage wins), streamline elimination on breaststroke, and 25 backstroke with a cup on the head (time + 5 s per cup drop; the fastest wins).
 - A group games: Catch me if you can, streamline elimination on breaststroke, and 25 crawl for speed and technique. Only final points are known for A group.
 - Data decisions confirmed by the user: Bernarda left before the third 50 of "kiselih", so her third swim counts as the average of her first two (52.95). Saša's backstroke total is 51.6 (two cup drops). Nives and Josip share 6th place in B group. The page shows final results only, with no notes about corrections to the handwritten sheets.
 

@@ -137,7 +137,7 @@ function pool(rows, games, max, label, id) {
 function gameB(g) {
   const cfg = {
     kiselih: {
-      rules: "Svaki plivač pliva 3×50 kraul s 20 sekundi pauze. Vremena se zbrajaju, dijele s 3 i s njegovim najbržim vremenom na 50 kraul. Najmanji postotak dobiva najviše bodova.",
+      rules: "Svaki plivač pliva 3×50 kraul s 15 sekundi pauze. Vremena se zbrajaju, dijele s 3 i s njegovim najbržim vremenom na 50 kraul. Najmanji postotak dobiva najviše bodova.",
       head: ["PR 50", "1. 50", "2. 50", "3. 50", "Prosjek", "Iznad PR-a"],
       cells: (r) => [fmtTime(r.pr), ...r.splits.map(fmtTime), fmtTime(r.mean), fmtPct(r.pct)],
       key: (r) => fmtPct(r.pct),
