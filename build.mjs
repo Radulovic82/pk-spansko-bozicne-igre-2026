@@ -144,7 +144,7 @@ function gameB(g) {
       detail: (r) => `<dl><div><dt>PR 50 kraul</dt><dd>${fmtTime(r.pr)}</dd></div><div><dt>Dionice</dt><dd>${r.splits.map(fmtTime).join(" · ")}</dd></div><div><dt>Prosjek</dt><dd>${fmtTime(r.mean)}</dd></div></dl>`,
     },
     streamline: {
-      rules: "Koliko plivača, toliko rundi. Svaka runda eliminira jednog plivača s najkraćim streamlineom (bez podvodnih). Bodovi prema broju rundi koje tko izdrži.",
+      rules: "Koliko plivača, toliko rundi. Streamline se izvodi nakon odraza sa starta, bez dodatnih pokreta nogama ili rukama. Svaka runda eliminira jednog plivača s najkraćim streamlineom. Bodovi prema broju rundi koje tko izdrži.",
       head: ["Ispadanje"],
       cells: (r) => [r.last ? "do kraja" : `${r.out}. runda`],
       key: (r) => (r.last ? "do kraja" : `${r.out}. runda`),
