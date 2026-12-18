@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "montserrat",
+        "createdAt": "2026-12-18T08:02:03.420Z",
+        "reason": "Brand-pinned: the club site pks.hr uses Montserrat and the user asked for its look"
+      }
+    ]
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T08:10:35.235Z",
+  "title": "Design System: Božićne igre 2026. · Plivački klub Špansko",
+  "extensions": {
+    "colorMeta": {
+      "club-blue": {
+        "role": "primary",
+        "displayName": "Club Blue",
+        "canonical": "oklch(69.9% 0.135 237)",
+        "tonalRamp": [
+          "#000d17",
+          "#052a3d",
+          "#044b6c",
+          "#1b6e99",
+          "#1693cf",
+          "#4bb9f8",
+          "#a2d9fd",
+          "#e0f1fd"
+        ]
+      },
+      "pool-water": {
+        "role": "primary",
+        "displayName": "Pool Water",
+        "canonical": "oklch(53.5% 0.131 246)",
+        "tonalRamp": [
+          "#000c1b",
+          "#022845",
+          "#014877",
+          "#056aac",
+          "#3e8fd1",
+          "#6bb5f5",
+          "#abd6fe",
+          "#e1f1ff"
+        ]
+      },
+      "water-grout": {
+        "role": "primary",
+        "displayName": "Water Grout",
+        "canonical": "oklch(58.5% 0.125 244)",
+        "tonalRamp": [
+          "#000c19",
+          "#042942",
+          "#054973",
+          "#0a6ba7",
+          "#3b90ce",
+          "#68b6f3",
+          "#aad7fd",
+          "#e1f1ff"
+        ]
+      },
+      "lane-ink": {
+        "role": "neutral",
+        "displayName": "Lane Ink",
+        "canonical": "oklch(27.8% 0.059 249)",
+        "tonalRamp": [
+          "#000c1c",
+          "#0c2842",
+          "#2c4762",
+          "#4e6984",
+          "#738ca5",
+          "#9ab1c8",
+          "#c0d3e8",
+          "#e3f0ff"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(45.6% 0.056 247)",
+        "tonalRamp": [
+          "#000c1a",
+          "#0f283e",
+          "#2c4861",
+          "#4c6985",
+          "#708da8",
+          "#96b1cc",
+          "#bbd4ed",
+          "#e3f0fe"
+        ]
+      },
+      "foam": {
+        "role": "neutral",
+        "displayName": "Foam",
+        "canonical": "oklch(95.7% 0.018 237)",
+        "tonalRamp": [
+          "#090c0e",
+          "#22272a",
+          "#40464a",
+          "#5f676d",
+          "#818b91",
+          "#a5b0b8",
+          "#c7d3dc",
+          "#e4f1fa"
+        ]
+      },
+      "deck-tile": {
+        "role": "neutral",
+        "displayName": "Deck Tile",
+        "canonical": "oklch(97.4% 0.006 239)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#252728",
+          "#434547",
+          "#646668",
+          "#878a8c",
+          "#abaeb1",
+          "#ced1d4",
+          "#ebeff2"
+        ]
+      },
+      "deck-grout": {
+        "role": "neutral",
+        "displayName": "Deck Grout",
+        "canonical": "oklch(93.3% 0.013 244)",
+        "tonalRamp": [
+          "#090b0d",
+          "#242729",
+          "#414649",
+          "#62676b",
+          "#848a8f",
+          "#a8afb5",
+          "#cad2d9",
+          "#e8f0f7"
+        ]
+      },
+      "coping": {
+        "role": "neutral",
+        "displayName": "Coping",
+        "canonical": "oklch(91.9% 0.016 239)",
+        "tonalRamp": [
+          "#090c0e",
+          "#23272a",
+          "#40464a",
+          "#60676c",
+          "#828a91",
+          "#a6afb7",
+          "#c8d3da",
+          "#e5f0f8"
+        ]
+      },
+      "tile-edge": {
+        "role": "neutral",
+        "displayName": "Tile Edge",
+        "canonical": "oklch(90.0% 0.020 240)",
+        "tonalRamp": [
+          "#080c0e",
+          "#22272b",
+          "#3f464c",
+          "#5f676e",
+          "#808b93",
+          "#a4b0b9",
+          "#c6d3dd",
+          "#e4f1fb"
+        ]
+      },
+      "wall-white": {
+        "role": "neutral",
+        "displayName": "Wall White",
+        "canonical": "oklch(100.0% 0.000 89)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "rope-red": {
+        "role": "tertiary",
+        "displayName": "Rope Red",
+        "canonical": "oklch(58.3% 0.200 23)",
+        "tonalRamp": [
+          "#1e0102",
+          "#4c070c",
+          "#830c1a",
+          "#bd1529",
+          "#e8474c",
+          "#f88984",
+          "#ffbeba",
+          "#fee9e7"
+        ]
+      },
+      "rope-green": {
+        "role": "tertiary",
+        "displayName": "Rope Green",
+        "canonical": "oklch(61.8% 0.141 152)",
+        "tonalRamp": [
+          "#001004",
+          "#022f15",
+          "#10532b",
+          "#197942",
+          "#34a15e",
+          "#63c683",
+          "#8ee9a9",
+          "#c9fed6"
+        ]
+      },
+      "cap-gold": {
+        "role": "tertiary",
+        "displayName": "Cap Gold",
+        "canonical": "oklch(83.4% 0.141 85)",
+        "tonalRamp": [
+          "#110a00",
+          "#322403",
+          "#574108",
+          "#7f6117",
+          "#a98324",
+          "#d5a632",
+          "#fbc958",
+          "#ffedc7"
+        ]
+      },
+      "cap-silver": {
+        "role": "tertiary",
+        "displayName": "Cap Silver",
+        "canonical": "oklch(90.3% 0.012 247)",
+        "tonalRamp": [
+          "#090b0d",
+          "#24272a",
+          "#424549",
+          "#62676b",
+          "#848a8f",
+          "#a8afb5",
+          "#cbd2d9",
+          "#e8eff6"
+        ]
+      },
+      "cap-bronze": {
+        "role": "tertiary",
+        "displayName": "Cap Bronze",
+        "canonical": "oklch(69.7% 0.119 58)",
+        "tonalRamp": [
+          "#160700",
+          "#3b1e04",
+          "#683703",
+          "#945417",
+          "#bd7639",
+          "#e59b5f",
+          "#fec395",
+          "#ffeadb"
+        ]
+      },
+      "your-cap": {
+        "role": "secondary",
+        "displayName": "Your Cap",
+        "canonical": "oklch(89.2% 0.157 92)",
+        "tonalRamp": [
+          "#0f0b00",
+          "#2f2503",
+          "#534303",
+          "#7a640c",
+          "#a38613",
+          "#cfaa16",
+          "#f4ce41",
+          "#feeebc"
+        ]
+      },
+      "your-row": {
+        "role": "secondary",
+        "displayName": "Your Row",
+        "canonical": "oklch(96.4% 0.065 97)",
+        "tonalRamp": [
+          "#0e0b02",
+          "#2b2714",
+          "#4b452c",
+          "#6e6647",
+          "#928a64",
+          "#b8af83",
+          "#dcd2a2",
+          "#faefbe"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page title on the water, once."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The games section heading on the deck."
+      },
+      "pool-title": {
+        "displayName": "Pool Title",
+        "purpose": "Group name above each pool."
+      },
+      "place-numeral": {
+        "displayName": "Place Numeral",
+        "purpose": "Place at the start wall of each lane; 1.3rem in game rows."
+      },
+      "total-numeral": {
+        "displayName": "Total Numeral",
+        "purpose": "Total points at the T."
+      },
+      "swimmer-name": {
+        "displayName": "Swimmer Name",
+        "purpose": "Name in each lane."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Group titles inside the games section."
+      },
+      "game-title": {
+        "displayName": "Game Title",
+        "purpose": "Each game's name."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Scoring and rules copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tabs, finder label, date, pool subtitles."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Per-game points, units, table headers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sunk-pool",
+        "value": "inset 0 10px 12px -8px rgba(5, 25, 45, 0.55), inset 0 0 0 2px rgba(14, 42, 68, 0.35)",
+        "purpose": "Inside the pool rim; the pool is recessed into the water floor."
+      },
+      {
+        "name": "cap",
+        "value": "0 3px 6px rgba(5, 25, 45, 0.4)",
+        "purpose": "Under swim caps in lanes."
+      },
+      {
+        "name": "cap-mini",
+        "value": "0 1px 2px rgba(5, 25, 45, 0.35)",
+        "purpose": "Under podium mini caps in game rows."
+      },
+      {
+        "name": "sticky-bar",
+        "value": "0 6px 14px -10px rgba(8, 30, 50, 0.6)",
+        "purpose": "Under the stuck tab bar only."
+      },
+      {
+        "name": "coping-line",
+        "value": "inset 0 -1px 0 #c8d6e1",
+        "purpose": "Inner line of the deck's coping edge."
+      },
+      {
+        "name": "rope-float",
+        "value": "drop-shadow(0 1px 0 rgba(14, 42, 68, 0.25))",
+        "purpose": "Filter on lane ropes lying on the deck."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All motion with travel: swim, chip press, chevron."
+      },
+      {
+        "name": "swim",
+        "value": "1.6s ease-out, delay calc(var(--i) * 90ms + 250ms), from width 22px",
+        "purpose": "Caps swim out to their points on load; motion-safe only."
+      },
+      {
+        "name": "state",
+        "value": "0.2s",
+        "purpose": "Colour and border changes on tabs, chips and the sticky bar background."
+      },
+      {
+        "name": "lane-highlight",
+        "value": "0.25s",
+        "purpose": "Lane background when selected; chevron rotation."
+      },
+      {
+        "name": "press",
+        "value": "scale(0.96) 0.2s ease-out",
+        "purpose": "Chip active state."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "720px"
+      },
+      {
+        "name": "lg",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Group Tabs",
+      "kind": "nav",
+      "refersTo": "group-tab",
+      "description": "Pill tabs switching between B grupa, A grupa and Igre; current tab fills white.",
+      "html": "<nav class=\"ds-water ds-tabs\"><a href=\"#\" class=\"ds-tab\" aria-current=\"true\">B grupa</a><a href=\"#\" class=\"ds-tab\">A grupa</a><a href=\"#\" class=\"ds-tab\">Igre</a></nav>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}:focus-visible{outline:3px solid #ffd84d;outline-offset:2px;border-radius:4px;}.ds-water{background-color:#1572b4;background-image:linear-gradient(#2a82c0 2px,transparent 2px),linear-gradient(90deg,#2a82c0 2px,transparent 2px);background-size:32px 32px;padding:16px;}.ds-tabs{display:flex;gap:.4rem;}.ds-tab{flex:1 1 0;text-align:center;padding:.7rem .5rem;min-height:44px;box-sizing:border-box;border-radius:999px;border:2px solid rgba(255,255,255,.55);color:#fff;font-weight:800;text-decoration:none;transition:background-color .2s,color .2s,border-color .2s;}.ds-tab:hover{border-color:#fff;}.ds-tab:active{background:rgba(255,255,255,.15);}.ds-tab[aria-current=\"true\"]{background:#fff;color:#1572b4;border-color:#fff;}"
+    },
+    {
+      "name": "Name Chip",
+      "kind": "chip",
+      "refersTo": "name-chip",
+      "description": "Finder chip; pressed marks you in yellow everywhere.",
+      "html": "<div class=\"ds-water ds-chips\"><button class=\"ds-chip\" aria-pressed=\"false\">Marina</button><button class=\"ds-chip\" aria-pressed=\"true\">Filip</button><button class=\"ds-chip\" aria-pressed=\"false\">Saša</button></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}:focus-visible{outline:3px solid #ffd84d;outline-offset:2px;border-radius:4px;}.ds-water{background-color:#1572b4;background-image:linear-gradient(#2a82c0 2px,transparent 2px),linear-gradient(90deg,#2a82c0 2px,transparent 2px);background-size:32px 32px;padding:16px;}.ds-chips{display:flex;flex-wrap:wrap;gap:.45rem;}.ds-chip{font:inherit;font-weight:700;font-size:.95rem;color:#fff;background:rgba(14,42,68,.28);border:2px solid transparent;border-radius:999px;padding:.45rem .9rem;min-height:40px;cursor:pointer;transition:background-color .2s,color .2s,transform .2s cubic-bezier(.16,1,.3,1);}.ds-chip:hover{background:rgba(14,42,68,.5);}.ds-chip:active{transform:scale(.96);}.ds-chip[aria-pressed=\"true\"]{background:#ffd84d;color:#0e2a44;}"
+    },
+    {
+      "name": "Pool Lane",
+      "kind": "custom",
+      "refersTo": "lane",
+      "description": "Signature: a swimmer's lane with place, name, per-game points, total and the cap swum toward the T.",
+      "html": "<div class=\"ds-water\"><ol class=\"ds-pool\"><li class=\"ds-lane ds-gold\" style=\"--p:.81\"><span class=\"ds-place\">1.</span><span class=\"ds-who\"><span class=\"ds-name\">Marina</span><span class=\"ds-per\">7 + 5 + 5</span></span><span class=\"ds-total\"><b>17</b><small>bodova</small></span><span class=\"ds-track\"><span class=\"ds-swim\"><span class=\"ds-cap\"></span></span></span></li><li class=\"ds-lane ds-me\" style=\"--p:.71\"><span class=\"ds-place\">2.</span><span class=\"ds-who\"><span class=\"ds-name\">Filip</span><span class=\"ds-per\">5 + 6 + 4</span></span><span class=\"ds-total\"><b>15</b><small>bodova</small></span><span class=\"ds-track\"><span class=\"ds-swim\"><span class=\"ds-cap\"></span></span></span></li></ol></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}.ds-water{background-color:#1572b4;background-image:linear-gradient(#2a82c0 2px,transparent 2px),linear-gradient(90deg,#2a82c0 2px,transparent 2px);background-size:32px 32px;padding:16px;color:#fff;}.ds-pool{list-style:none;margin:0;padding:.25rem 0;border:6px solid #35a9e7;border-radius:4px;box-shadow:inset 0 10px 12px -8px rgba(5,25,45,.55),inset 0 0 0 2px rgba(14,42,68,.35);}.ds-lane{position:relative;display:grid;grid-template-columns:2.6rem 1fr auto;grid-template-areas:\"place who total\" \"track track track\";align-items:center;column-gap:.6rem;padding:.65rem .9rem .6rem;transition:background-color .25s;}.ds-lane+.ds-lane::before{content:\"\";position:absolute;left:0;right:0;top:-5px;height:10px;background:linear-gradient(90deg,#2f9d5a 0 50px,transparent 50px calc(100% - 50px),#2f9d5a calc(100% - 50px)),repeating-linear-gradient(90deg,#d8343d 0 10px,#fff 10px 20px);-webkit-mask:radial-gradient(circle at 5px 5px,#000 3.9px,transparent 4.4px) 0 0/10px 10px repeat-x;mask:radial-gradient(circle at 5px 5px,#000 3.9px,transparent 4.4px) 0 0/10px 10px repeat-x;}.ds-place{grid-area:place;font-weight:900;font-size:1.75rem;letter-spacing:-.03em;line-height:1;}.ds-gold .ds-place{color:#f2c14e;}.ds-who{grid-area:who;display:flex;flex-direction:column;}.ds-name{font-weight:800;font-size:1.2rem;line-height:1.2;}.ds-per{font-size:.8rem;font-weight:600;color:#e6f3fc;}.ds-total{grid-area:total;text-align:right;line-height:1;}.ds-total b{font-size:1.9rem;font-weight:900;letter-spacing:-.02em;}.ds-total small{display:block;font-size:.75rem;font-weight:600;color:#e6f3fc;margin-top:.15rem;}.ds-track{grid-area:track;position:relative;height:22px;margin-top:.4rem;}.ds-track::before{content:\"\";position:absolute;left:0;right:4px;top:50%;height:6px;transform:translateY(-50%);background:#0e2a44;border-radius:1px;}.ds-track::after{content:\"\";position:absolute;right:0;top:0;bottom:0;width:6px;background:#0e2a44;}.ds-swim{position:absolute;left:0;top:0;bottom:0;width:calc(var(--p)*(100% - 22px) + 22px);}.ds-swim::before{content:\"\";position:absolute;left:0;right:12px;top:50%;height:4px;transform:translateY(-50%);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.75));border-radius:2px;}.ds-cap{position:absolute;right:0;top:-1px;width:24px;height:24px;border-radius:50% 50% 46% 46%;background:#fff;border:2px solid #0e2a44;box-shadow:0 3px 6px rgba(5,25,45,.4);box-sizing:border-box;}.ds-cap::before{content:\"\";position:absolute;left:-2px;right:-2px;top:9px;height:3px;background:#0e2a44;}.ds-cap::after{content:\"\";position:absolute;right:1px;top:7px;width:8px;height:7px;border-radius:50%;background:#35a9e7;border:2px solid #0e2a44;box-sizing:content-box;}.ds-gold .ds-cap{background:#f2c14e;}.ds-me{background:rgba(255,216,77,.18);box-shadow:inset 0 0 0 3px #ffd84d;}.ds-me .ds-cap{background:#ffd84d;}@media (prefers-reduced-motion:no-preference){.ds-swim{animation:ds-swim 1.6s cubic-bezier(.16,1,.3,1) both;}@keyframes ds-swim{from{width:22px;}}}"
+    },
+    {
+      "name": "Swim Cap",
+      "kind": "custom",
+      "refersTo": "swim-cap",
+      "description": "Signature: the swimmer marker with goggle strap and club-blue lens, in white, podium metals or your yellow.",
+      "html": "<div class=\"ds-water ds-row\"><span class=\"ds-slot\"><span class=\"ds-cap\"></span></span><span class=\"ds-slot\"><span class=\"ds-cap\" style=\"background:#f2c14e\"></span></span><span class=\"ds-slot\"><span class=\"ds-cap\" style=\"background:#d9e0e7\"></span></span><span class=\"ds-slot\"><span class=\"ds-cap\" style=\"background:#d48a4d\"></span></span><span class=\"ds-slot\"><span class=\"ds-cap\" style=\"background:#ffd84d\"></span></span></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}.ds-water{background-color:#1572b4;background-image:linear-gradient(#2a82c0 2px,transparent 2px),linear-gradient(90deg,#2a82c0 2px,transparent 2px);background-size:32px 32px;padding:20px;}.ds-row{display:flex;gap:20px;}.ds-slot{position:relative;width:24px;height:24px;}.ds-cap{position:absolute;right:0;top:-1px;width:24px;height:24px;border-radius:50% 50% 46% 46%;background:#fff;border:2px solid #0e2a44;box-shadow:0 3px 6px rgba(5,25,45,.4);box-sizing:border-box;}.ds-cap::before{content:\"\";position:absolute;left:-2px;right:-2px;top:9px;height:3px;background:#0e2a44;}.ds-cap::after{content:\"\";position:absolute;right:1px;top:7px;width:8px;height:7px;border-radius:50%;background:#35a9e7;border:2px solid #0e2a44;box-sizing:content-box;}"
+    },
+    {
+      "name": "Lane Rope",
+      "kind": "custom",
+      "refersTo": "lane",
+      "description": "Signature: red and white floats, green near the walls; separates lanes and heads each game.",
+      "html": "<div class=\"ds-deck\"><span class=\"ds-rope\"></span></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}.ds-deck{background-color:#f3f7fa;background-image:linear-gradient(#e2eaf1 2px,transparent 2px),linear-gradient(90deg,#e2eaf1 2px,transparent 2px);background-size:40px 40px;padding:24px 16px;}.ds-rope{display:block;height:10px;background:linear-gradient(90deg,#2f9d5a 0 50px,transparent 50px calc(100% - 50px),#2f9d5a calc(100% - 50px)),repeating-linear-gradient(90deg,#d8343d 0 10px,#fff 10px 20px);-webkit-mask:radial-gradient(circle at 5px 5px,#000 3.9px,transparent 4.4px) 0 0/10px 10px repeat-x;mask:radial-gradient(circle at 5px 5px,#000 3.9px,transparent 4.4px) 0 0/10px 10px repeat-x;}.ds-rope{filter:drop-shadow(0 1px 0 rgba(14,42,68,.25));}"
+    },
+    {
+      "name": "Points Cap",
+      "kind": "chip",
+      "refersTo": "points-cap",
+      "description": "Points earned in one game, as a club-blue pill.",
+      "html": "<div class=\"ds-deck\"><span class=\"ds-pts\">7</span> <span class=\"ds-pts\">6</span> <span class=\"ds-pts\">1</span></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}.ds-deck{background-color:#f3f7fa;background-image:linear-gradient(#e2eaf1 2px,transparent 2px),linear-gradient(90deg,#e2eaf1 2px,transparent 2px);background-size:40px 40px;padding:16px;}.ds-pts{display:inline-block;min-width:2.5rem;text-align:center;background:#35a9e7;color:#0e2a44;font-weight:900;border-radius:999px;padding:.15rem .5rem;font-size:.95rem;}"
+    },
+    {
+      "name": "Result Rows",
+      "kind": "card",
+      "refersTo": "result-list",
+      "description": "Game results on phones: expandable rows on a white sheet lying on the deck.",
+      "html": "<div class=\"ds-deck\"><span class=\"ds-rope\"></span><h4 class=\"ds-h\">Kiselih 3×50</h4><ol class=\"ds-rows\"><li class=\"ds-m1\"><details><summary><span class=\"ds-pl\">1.</span><span class=\"ds-nm\">Marina</span><span class=\"ds-key\">+6,1 %</span><span class=\"ds-pts\">7</span><svg class=\"ds-chev\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 6l4 4 4-4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></summary><dl><div><dt>PR 50 kraul</dt><dd>46,00</dd></div><div><dt>Prosjek</dt><dd>48,81</dd></div></dl></details></li><li class=\"ds-me\"><details><summary><span class=\"ds-pl\">4.</span><span class=\"ds-nm\">Nives</span><span class=\"ds-key\">+13,9 %</span><span class=\"ds-pts\">4</span><svg class=\"ds-chev\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 6l4 4 4-4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></summary><dl><div><dt>PR 50 kraul</dt><dd>49,00</dd></div></dl></details></li></ol></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}:focus-visible{outline:3px solid #ffd84d;outline-offset:2px;border-radius:4px;}.ds-deck{background-color:#f3f7fa;background-image:linear-gradient(#e2eaf1 2px,transparent 2px),linear-gradient(90deg,#e2eaf1 2px,transparent 2px);background-size:40px 40px;padding:16px;color:#0e2a44;}.ds-rope{display:block;height:10px;background:linear-gradient(90deg,#2f9d5a 0 50px,transparent 50px calc(100% - 50px),#2f9d5a calc(100% - 50px)),repeating-linear-gradient(90deg,#d8343d 0 10px,#fff 10px 20px);-webkit-mask:radial-gradient(circle at 5px 5px,#000 3.9px,transparent 4.4px) 0 0/10px 10px repeat-x;mask:radial-gradient(circle at 5px 5px,#000 3.9px,transparent 4.4px) 0 0/10px 10px repeat-x;}.ds-rope{margin-bottom:1rem;}.ds-h{margin:0;font-size:1.25rem;font-weight:800;}.ds-rows{list-style:none;margin:1rem 0 0;padding:0;background:#fff;border:2px solid #d3e0ea;border-radius:4px;overflow:hidden;}.ds-rows li+li{border-top:1px solid #e2eaf1;}.ds-rows summary{display:grid;grid-template-columns:3.4rem 1fr auto 2.5rem 1.25rem;align-items:center;gap:.5rem;padding:.7rem .85rem;min-height:52px;cursor:pointer;list-style:none;}.ds-rows summary::-webkit-details-marker{display:none;}.ds-rows summary:hover .ds-nm{text-decoration:underline;}.ds-pl{font-size:1.3rem;font-weight:900;letter-spacing:-.03em;line-height:1;display:inline-flex;align-items:center;}.ds-m1 .ds-pl::after{content:\"\";display:inline-block;width:18px;height:18px;margin-left:.3rem;box-sizing:border-box;border:2px solid #0e2a44;border-radius:50% 50% 46% 46%;background:radial-gradient(circle at 74% 52%,#35a9e7 0 2.5px,#0e2a44 2.6px 4px,transparent 4.2px),linear-gradient(#0e2a44,#0e2a44) 0 52%/100% 2px no-repeat,#f2c14e;box-shadow:0 1px 2px rgba(5,25,45,.35);}.ds-nm{font-weight:700;}.ds-key{font-size:.9rem;font-weight:600;color:#3d5a75;text-align:right;}.ds-pts{display:inline-block;min-width:2.5rem;text-align:center;background:#35a9e7;color:#0e2a44;font-weight:900;border-radius:999px;padding:.15rem .5rem;font-size:.95rem;}.ds-chev{width:1.1rem;height:1.1rem;color:#3d5a75;transition:transform .25s cubic-bezier(.16,1,.3,1);}details[open] .ds-chev{transform:rotate(180deg);}.ds-rows dl{margin:0;padding:0 .85rem .85rem 3.35rem;display:grid;gap:.35rem;font-size:.9rem;}.ds-rows dl div{display:flex;justify-content:space-between;}.ds-rows dt{color:#3d5a75;}.ds-rows dd{margin:0;font-weight:700;}.ds-me{background:#fff4c2;}"
+    },
+    {
+      "name": "Results Table",
+      "kind": "card",
+      "refersTo": "result-list",
+      "description": "Game results from 720px: the same sheet as a table.",
+      "html": "<div class=\"ds-deck\"><table class=\"ds-t\"><thead><tr><th>Mj.</th><th>Ime</th><th class=\"ds-num\">Vrijeme</th><th class=\"ds-num\">Bodovi</th></tr></thead><tbody><tr><td class=\"ds-pl\">1.</td><th>Ivana</th><td class=\"ds-num\">21,50 s</td><td class=\"ds-num\"><span class=\"ds-pts\">7</span></td></tr><tr class=\"ds-me\"><td class=\"ds-pl\">4.</td><th>Filip</th><td class=\"ds-num\">35,30 s</td><td class=\"ds-num\"><span class=\"ds-pts\">4</span></td></tr></tbody></table></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}.ds-deck{background-color:#f3f7fa;background-image:linear-gradient(#e2eaf1 2px,transparent 2px),linear-gradient(90deg,#e2eaf1 2px,transparent 2px);background-size:40px 40px;padding:16px;color:#0e2a44;}.ds-t{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:2px solid #d3e0ea;border-radius:4px;overflow:hidden;}.ds-t th,.ds-t td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid #e2eaf1;white-space:nowrap;}.ds-t tbody tr:last-child>*{border-bottom:0;}.ds-t thead th{font-size:.8rem;font-weight:700;color:#3d5a75;background:#f3f7fa;}.ds-t tbody th{font-weight:700;}.ds-t tbody tr:hover>*{background:#f3f7fa;}.ds-num{text-align:right!important;}.ds-pl{font-size:1.3rem;font-weight:900;letter-spacing:-.03em;width:4.25rem;}.ds-pts{display:inline-block;min-width:2.5rem;text-align:center;background:#35a9e7;color:#0e2a44;font-weight:900;border-radius:999px;padding:.15rem .5rem;}.ds-me>*{background:#fff4c2!important;}"
+    },
+    {
+      "name": "Skip Link",
+      "kind": "button",
+      "refersTo": "skip-link",
+      "description": "Yellow pill skip link shown on focus.",
+      "html": "<div class=\"ds-deck\"><a class=\"ds-skip\" href=\"#\">Preskoči na rezultate</a></div>",
+      "css": ":host{--club:#35a9e7;--water:#1572b4;--ink:#0e2a44;--ink-2:#3d5a75;--deck:#f3f7fa;--grout:#e2eaf1;--foam:#e6f3fc;--red:#d8343d;--green:#2f9d5a;--gold:#f2c14e;--silver:#d9e0e7;--bronze:#d48a4d;--me:#ffd84d;--ease-out:cubic-bezier(0.16,1,0.3,1);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums;}:focus-visible{outline:3px solid #ffd84d;outline-offset:2px;border-radius:4px;}.ds-deck{background-color:#f3f7fa;background-image:linear-gradient(#e2eaf1 2px,transparent 2px),linear-gradient(90deg,#e2eaf1 2px,transparent 2px);background-size:40px 40px;padding:16px;}.ds-skip{display:inline-block;background:#ffd84d;color:#0e2a44;font-weight:700;padding:.6rem 1rem;border-radius:999px;text-decoration:none;}.ds-skip:hover{text-decoration:underline;}.ds-skip:active{transform:scale(.97);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pool Floor From Above",
+    "overview": "The page is the club pool photographed straight down. The top strip is the white tiled deck carrying the club logo; below it the water begins, a field of square blue tiles with darker grout, and the standings sit in a pool sunk into that floor. Every swimmer is a lane. Points are distance: a swim cap travels along the black lane line toward the T at the wall, as far as the score allows. The game results further down are carried back up onto the deck, where white sheets sit on the tiles like the scoresheets on poolside.\n\nThe world is festive through the pool's own materials, not through Christmas ornament: the lane ropes are round floats in red and white with green near the walls, which reads as Christmas without a single bauble. Montserrat at its heaviest carries every numeral and name in tabular figures, so place and points read first, at a glance, on a phone. It refuses the generic white results table for the standings and refuses the corporate dashboard tone.\n\nThe built world departs from the original direction in two places and the build is canonical: the water grout is a darker blue (#2a82c0) rather than fine white lines, and the pool's rim is a 6px club-blue edge rather than a white wall.",
+    "keyCharacteristics": [
+      "Two tile floors only: blue water and pale deck, each a 2px grout grid.",
+      "Standings as lanes with a proportional cap, never as a table.",
+      "Montserrat 800 to 900 with tabular figures for every number and name.",
+      "Podium marked by gold, silver and bronze swim caps.",
+      "One highlight colour, your-cap yellow, meaning \"you\"."
+    ],
+    "rules": [
+      {
+        "name": "The Rope Colours Rule",
+        "body": "Red and green exist only as lane-rope floats, red and white alternating every 10px, green for the 50px nearest each wall; they never mark status, text or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Yellow Rule",
+        "body": "Your-cap yellow means \"this is you\" (pressed chip, highlighted lane ring and cap, highlighted row) and \"you are here\" (focus ring, selection, skip link); it is never used for emphasis or decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Heavy Numeral Rule",
+        "body": "Every place and points figure is Montserrat 900 with tabular figures and negative tracking, and outweighs the name beside it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sunk Pool Rule",
+        "body": "Containers never lift off the floor; the pool reads as recessed (inset shadow and club-blue rim), and result sheets lie flat on the deck with a 2px tile-edge border and no shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Tile Edge Rule",
+        "body": "Only pills and caps break the square; any container rounder than 4px is off-system.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** set every surface on one of the two floors: water (#1572b4 with 2px #2a82c0 grout on 32px tiles) or deck (#f3f7fa with 2px #e2eaf1 grout on 40px tiles).",
+      "**Do** show overall points as distance: a cap along a 6px ink lane line toward the T, proportional to points over the group maximum.",
+      "**Do** mark places 1 to 3 with gold (#f2c14e), silver (#d9e0e7) and bronze (#d48a4d) swim caps, 24px in lanes and 18px in game rows.",
+      "**Do** separate stacked lanes and games with the lane rope.",
+      "**Do** keep secondary text on water in foam (#e6f3fc) and on the deck in muted ink (#3d5a75).",
+      "**Do** collapse game tables into expandable rows below 720px.",
+      "**Do** gate the swim animation and smooth scrolling behind `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** render the overall standings as a generic white results table.",
+      "**Don't** use rope red (#d8343d) or rope green (#2f9d5a) for anything but rope floats.",
+      "**Don't** use your-cap yellow (#ffd84d) for anything but the selected swimmer and focus.",
+      "**Don't** lift containers with drop shadows or round them past 4px.",
+      "**Don't** add a second typeface or a numeral without tabular figures."
+    ]
+  }
+}
